@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio | Pedro Sousa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="./css/main.css">
 </head>
+
 <body>
     <header>
         <nav>
@@ -25,22 +28,218 @@
 
             <div class="nav-right">
                 <a href="#contato" class="botao">Fale comigo</a>
+                <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
             </div>
         </nav>
     </header>
 
     <main>
-        <section id="inicio"></section>
-        <section id="sobre"></section>
-        <section id="skills"></section>
-        <section id="cursos"></section>
-        <section id="contato"></section>
+        <section id="inicio">
+            <div class="hero">
+                <div class="hero-texto">
+                    <p class="hero-oi">Olá, eu sou</p>
+                    <h1>Pedro Henrique Ferreira de Sousa</h1>
+                    <p class="hero-cargo">Estudante de <span id="typed"></span><span class="cursor">|</span></p>
+                    <p class="hero-desc">Aprendo desenvolvimento web na prática: crio sites, apps e sistemas com banco
+                        de dados.</p>
+                    <div class="hero-botoes">
+                        <a href="#skills" class="botao">Ver projetos</a>
+                        <a href="#contato" class="botao-sec">Entrar em contato</a>
+                    </div>
+                </div>
+
+                <div class="code-card" aria-hidden="true">
+                    <div class="code-topo"><i></i><i></i><i></i></div>
+                    <pre><code><b>const</b> pedro = {
+                        formacao: <em>"Informática para Internet"</em>,
+                        escola: <em>"ETEC"</em>,
+                        curso: <em>"Dev Web, Instituto Percorre"</em>,
+                        gosta: [<em>"web"</em>, <em>"programação"</em>, <em>"matemática"</em>],
+                        objetivo: <em>"entrar na área de TI"</em>
+                    };</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <div class="sobre-grid">
+                <div class="card perfil">
+                    <img class="avatar" src="./img/eu3.png" alt="Foto de Pedro Henrique">
+                    <h4>Pedro Henrique</h4>
+                    <p>Estudante de TI</p>
+                    <ul class="infos">
+                        <li><i class="fa-solid fa-graduation-cap"></i>ETEC, Informática para Internet</li>
+                        <li><i class="fa-solid fa-laptop-code"></i>Instituto Percorre, em Santana</li>
+                        <li><i class="fa-solid fa-calculator"></i>Gosto de matemática e lógica</li>
+                        <li><i class="fa-solid fa-bullseye"></i>Objetivo: entrar na área de TI</li>
+                    </ul>
+                </div>
+
+                <div class="sobre-texto">
+                    <p>Curso Informática para Internet na ETEC e desenvolvimento web no Instituto Percorre. Gosto de
+                        transformar uma ideia em algo que funciona na tela, do HTML ao banco de dados.</p>
+                    <p>Tenho certificados em TI e em matemática, e a lógica é o que mais me ajuda a programar. Quero
+                        ingressar na área de informática, como técnico em TI ou engenheiro de software.</p>
+                    <div class="numeros">
+                        <div class="card"><strong data-count="8">0</strong><span>tecnologias que uso</span></div>
+                        <div class="card"><strong data-count="3">0</strong><span>projetos feitos</span></div>
+                        <div class="card"><strong data-count="2">0</strong><span>escolas de TI</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <div class="skill-topo"><span>HTML</span><small>Bom</small></div>
+                    <div class="barra"><i data-nivel="85"></i></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-topo"><span>CSS</span><small>Bom</small></div>
+                    <div class="barra"><i data-nivel="80"></i></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-topo"><span>JavaScript</span><small>Aprendendo</small></div>
+                    <div class="barra"><i data-nivel="60"></i></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-topo"><span>PHP</span><small>Aprendendo</small></div>
+                    <div class="barra"><i data-nivel="55"></i></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-topo"><span>MySQL</span><small>Aprendendo</small></div>
+                    <div class="barra"><i data-nivel="55"></i></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-topo"><span>Android Studio</span><small>Aprendendo</small></div>
+                    <div class="barra"><i data-nivel="50"></i></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-topo"><span>Python</span><small>Aprendendo</small></div>
+                    <div class="barra"><i data-nivel="40"></i></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-topo"><span>Java</span><small>Começando</small></div>
+                    <div class="barra"><i data-nivel="25"></i></div>
+                </div>
+            </div>
+
+            <h3>Projetos</h3>
+            <div class="projetos-grid">
+                <article class="card projeto">
+                    <div class="icone"><i class="fa-solid fa-globe"></i></div>
+                    <h4>Site do TCC</h4>
+                    <p>Consultoria Apis, que faz sites para empresas. O site da Lupita é o cliente de exemplo.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="https://github.com/Pedropii77/TCC-Apis-Percorre-202602" target="_blank" rel="noopener">Ver
+                        no GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </article>
+                <article class="card projeto">
+                    <div class="icone"><i class="fa-solid fa-book-open"></i></div>
+                    <h4>Aulas do Percorre</h4>
+                    <p>Exercícios e atividades do curso de Desenvolvimento Web do Instituto Percorre.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>Lógica</span></div>
+                    <a href="https://github.com/Pedropii77/Aulas-Percorre-202602" target="_blank" rel="noopener">Ver no
+                        GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </article>
+                <article class="card projeto">
+                    <div class="icone"><i class="fa-solid fa-user"></i></div>
+                    <h4>Este portfólio</h4>
+                    <p>Meu site pessoal, feito do zero para mostrar meus projetos e formas de contato.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="https://github.com/Pedropii77/Portfolio-Percorre-202602" target="_blank" rel="noopener">Ver
+                        no GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <section id="cursos">
+            <h2>Cursos</h2>
+            <ol class="linha-tempo">
+                <li class="card">
+                    <h4>Técnico em Informática para Internet</h4>
+                    <p>ETEC. Curso técnico em andamento.</p>
+                </li>
+                <li class="card">
+                    <h4>Desenvolvimento Web</h4>
+                    <p>Instituto Percorre, em Santana. HTML, CSS, JavaScript, PHP e MySQL.</p>
+                </li>
+                <li class="card">
+                    <h4>Certificados de TI e matemática</h4>
+                    <p>Cursos complementares que reforçam a base de lógica.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <p>Quer falar sobre uma vaga, um projeto ou só trocar uma ideia? Escolha o canal que for melhor para
+                        você.</p>
+                    <a class="rede card" href="mailto:pedrofrpii77@gmail.com"><i
+                            class="fa-solid fa-envelope"></i><span>E-mail<small>pedrofrpii77@gmail.com</small></span></a>
+                    <a class="rede card" href="https://www.linkedin.com/in/pedrohenriqueferreiradesousa/?locale=pt-BR"
+                        target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i><span>LinkedIn<small>Pedro
+                                Henrique Ferreira de Sousa</small></span></a>
+                    <a class="rede card" href="https://github.com/Pedropii77" target="_blank" rel="noopener"><i
+                            class="fa-brands fa-github"></i><span>GitHub<small>Pedropii77</small></span></a>
+                    <a class="rede card" href="https://instagram.com/pedrouzx._77" target="_blank" rel="noopener"><i
+                            class="fa-brands fa-instagram"></i><span>Instagram<small>@pedrouzx._77</small></span></a>
+                    <a class="rede card" href="https://wa.me/5511950744025" data-whatsapp target="_blank"
+                        rel="noopener"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp<small>Chamar no
+                                WhatsApp</small></span></a>
+                </div>
+
+                <form id="form-contato" class="card" novalidate>
+                    <h4>Envie uma mensagem</h4>
+                    <label>Nome<input type="text" id="nome" placeholder="Seu nome" required></label>
+                    <label>E-mail<input type="email" id="email" placeholder="voce@email.com" required></label>
+                    <label>Mensagem<textarea id="msg" rows="5" placeholder="Escreva sua mensagem"
+                            required></textarea></label>
+                    <p class="erro" id="erro" role="alert"></p>
+                    <button type="submit" class="botao"><i class="fa-solid fa-paper-plane"></i> Enviar mensagem</button>
+                </form>
+            </div>
+        </section>
     </main>
 
     <footer>
-
+        <div class="footer-grid">
+            <div>
+                <a href="#inicio" class="logo">Pedro<span>.</span></a>
+                <p>Estudante de TI criando sites, apps e sistemas. Aberto a vagas de jovem aprendiz e estágio.</p>
+            </div>
+            <div>
+                <h5>Menu</h5>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#cursos">Cursos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Redes</h5>
+                <div class="redes">
+                    <a href="https://github.com/Pedropii77" target="_blank" rel="noopener" aria-label="GitHub"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/pedrohenriqueferreiradesousa/?locale=pt-BR" target="_blank"
+                        rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com/pedrouzx._77" target="_blank" rel="noopener"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/5511950744025" data-whatsapp target="_blank" rel="noopener"
+                        aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <p class="copy">© <span id="ano"></span> Pedro Henrique Ferreira de Sousa. Feito com HTML, CSS e JavaScript.</p>
     </footer>
 
     <script src="./js/main.js" defer></script>
 </body>
+
 </html>

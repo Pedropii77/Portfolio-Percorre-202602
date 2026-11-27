@@ -18,7 +18,6 @@ Meu portfólio de desenvolvedor web: projetos, habilidades e contatos, construí
 ```
 Portfolio-Percorre-202602/
 ├── css/          # Estilos do site
-├── html/         # Páginas e seções em HTML
 ├── images/       # Imagens e ícones
 ├── js/           # Scripts em JavaScript
 └── index.html    # Página principal
