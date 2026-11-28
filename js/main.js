@@ -1,5 +1,5 @@
 // Efeito de digitação no hero
-const cargos = ["Informática para Internet", "Desenvolvimento Web", "Programação Mobile"];
+const cargos = ["Informática para Internet", "Desenvolvimento Web", "Programação"];
 const alvo = document.getElementById("typed");
 let c = 0, l = 0, apagando = false;
 
