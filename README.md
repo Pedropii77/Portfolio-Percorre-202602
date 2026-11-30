@@ -20,7 +20,7 @@ Meu portfólio de desenvolvedor web: projetos, habilidades e contatos, construí
 ```
 Portfolio-Percorre-202602/
 ├── css/          # Estilos do site
-├── images/       # Imagens e ícones
+├── img/       # Imagens e ícones
 ├── js/           # Scripts em JavaScript
 └── index.html    # Página principal
 ```

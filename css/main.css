@@ -23,6 +23,7 @@ body {
     background: #12141a;
     color: #e8eaed;
     line-height: 1.7;
+    overflow-x: hidden;
 }
 
 a {
@@ -33,6 +34,10 @@ a {
 ul,
 ol {
     list-style: none;
+}
+
+img {
+    max-width: 100%;
 }
 
 h1, h2, h3, h4, h5, .logo {
@@ -164,11 +169,16 @@ h4 {
     padding-top: 80px;
 }
 
+/* ---------- Hero ---------- */
 .hero {
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
     gap: 56px;
     align-items: center;
+}
+
+.hero > * {
+    min-width: 0;
 }
 
 .hero-oi {
@@ -177,13 +187,15 @@ h4 {
 }
 
 h1 {
-    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    font-size: clamp(2rem, 4vw, 3.3rem);
     line-height: 1.1;
     margin: 8px 0 20px;
+    overflow-wrap: break-word;
 }
 
 .hero-cargo {
     font-size: 1.45rem;
+    min-height: 3.4em;
 }
 
 #typed {
@@ -208,6 +220,8 @@ h1 {
 }
 
 .code-card {
+    min-width: 0;
+    max-width: 100%;
     border: 2px solid transparent;
     border-radius: 20px;
     background:
@@ -233,9 +247,12 @@ h1 {
 
 .code-card pre {
     padding: 22px;
-    overflow-x: auto;
-    font: 0.95rem/1.8 ui-monospace, Consolas, monospace;
+    overflow: hidden;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font: clamp(0.75rem, 1.2vw, 0.9rem)/1.8 ui-monospace, Consolas, monospace;
     color: #c9d1d9;
+    tab-size: 2;
 }
 
 .code-card b {
@@ -248,6 +265,7 @@ h1 {
     font-style: normal;
 }
 
+/* ---------- Cards ---------- */
 .card {
     position: relative;
     overflow: hidden;
@@ -275,9 +293,10 @@ h1 {
     position: relative;
 }
 
+/* ---------- Sobre ---------- */
 .sobre-grid {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
     gap: 32px;
     align-items: start;
 }
@@ -319,6 +338,7 @@ h1 {
 .infos i,
 .rede i {
     width: 24px;
+    flex-shrink: 0;
     text-align: center;
     color: #4ade80;
 }
@@ -332,7 +352,7 @@ h1 {
 
 .numeros {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
     margin-top: 8px;
 }
@@ -353,9 +373,10 @@ h1 {
     font-size: 0.9rem;
 }
 
+/* ---------- Skills ---------- */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px 48px;
 }
 
@@ -389,9 +410,10 @@ h1 {
     transition: width 1.2s ease;
 }
 
+/* ---------- Projetos ---------- */
 .projetos-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -447,6 +469,7 @@ h1 {
     text-decoration: underline;
 }
 
+/* ---------- Cursos ---------- */
 .linha-tempo {
     position: relative;
     display: grid;
@@ -484,9 +507,10 @@ h1 {
     color: #a3a9b1;
 }
 
+/* ---------- Contato ---------- */
 .contato-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 40px;
     align-items: start;
 }
@@ -505,6 +529,11 @@ h1 {
     padding: 16px 22px;
     color: #e8eaed;
     font-weight: 600;
+}
+
+.rede span {
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .rede i {
@@ -531,6 +560,7 @@ label {
 
 input,
 textarea {
+    width: 100%;
     padding: 12px 16px;
     border: 1px solid #343944;
     border-radius: 12px;
@@ -538,6 +568,10 @@ textarea {
     color: #e8eaed;
     font: inherit;
     transition: border-color 0.3s;
+}
+
+textarea {
+    resize: none;
 }
 
 input:focus,
@@ -560,6 +594,7 @@ form .botao {
     justify-self: start;
 }
 
+/* ---------- Rodapé ---------- */
 footer {
     margin-top: 120px;
     padding: 56px 20px 28px;
@@ -597,6 +632,7 @@ footer {
 
 .redes {
     display: flex;
+    flex-wrap: wrap;
     gap: 12px;
 }
 
@@ -636,8 +672,33 @@ footer {
     50% { opacity: 0; }
 }
 
+/* ---------- Responsivo ---------- */
+@media (max-width: 960px) {
+    .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    .hero-cargo {
+        min-height: 0;
+    }
+
+    .code-card {
+        max-width: 560px;
+    }
+
+    .projetos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 @media (max-width: 800px) {
-    html { font-size: 17px; }
+    html { font-size: 16px; }
+
+    section { padding-top: 80px; }
+    #inicio { padding-top: 48px; }
+    h2 { font-size: 2rem; margin-bottom: 28px; }
+    h3 { margin-top: 48px; }
 
     .nav-toggle { display: block; }
     .nav-right .botao { display: none; }
@@ -656,13 +717,35 @@ footer {
     .nav-center.aberto { display: block; }
     .nav-links { flex-direction: column; gap: 16px; }
 
-    .hero,
     .sobre-grid,
     .skills-grid,
     .projetos-grid,
     .contato-grid,
-    .footer-grid,
-    .numeros { grid-template-columns: 1fr; }
+    .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .skills-grid { gap: 22px; }
+    .numeros strong { font-size: 2rem; }
+    footer { margin-top: 80px; }
+}
+
+@media (max-width: 480px) {
+    section { padding-left: 16px; padding-right: 16px; }
+
+    .hero-botoes .botao,
+    .hero-botoes .botao-sec {
+        width: 100%;
+        text-align: center;
+    }
+
+    .avatar { width: 180px; height: 180px; }
+    .numeros { grid-template-columns: minmax(0, 1fr); }
+    .code-card pre { font-size: 0.8rem; padding: 16px; }
+    .linha-tempo { padding-left: 32px; }
+    .linha-tempo li::after { left: -32px; }
+    .rede { padding: 14px 16px; }
+    .card { padding: 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
