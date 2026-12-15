@@ -2,7 +2,7 @@
  
 Meu portfólio de desenvolvedor web: projetos, habilidades e contatos, construído com **HTML**, **CSS** e **JavaScript** no curso de Desenvolvimento Web do **Instituto Percorre**.
 
-[Acesse o site](https://pedropii77.github.io/Portfolio-Percorre-202602/)
+[Acesse o site](https://portfoliopedrosousa.vercel.app/)
 
 ---
  
