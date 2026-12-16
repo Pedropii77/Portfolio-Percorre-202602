@@ -44,9 +44,9 @@ Portfolio-Percorre-202602/
  
 ## 👨‍💻 Autor
  
-<p align="center">
-   **Pedro Henrique Ferreira de Sousa**
+**Pedro Henrique Ferreira de Sousa**
 
+<p align="center">
    <a href="https://github.com/Pedropii77"><img src="https://skillicons.dev/icons?i=github"/></a>
 </p>
  
