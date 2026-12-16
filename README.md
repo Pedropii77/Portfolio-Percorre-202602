@@ -8,10 +8,10 @@ Meu portfólio de desenvolvedor web: projetos, habilidades e contatos, construí
  
 ## 🛠️ Tecnologias
  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,vscode" />
+</p>
+
  
 ---
  
@@ -20,7 +20,7 @@ Meu portfólio de desenvolvedor web: projetos, habilidades e contatos, construí
 ```
 Portfolio-Percorre-202602/
 ├── css/          # Estilos do site
-├── img/       # Imagens e ícones
+├── img/          # Imagens e ícones
 ├── js/           # Scripts em JavaScript
 └── index.html    # Página principal
 ```
@@ -43,8 +43,10 @@ Portfolio-Percorre-202602/
 ## 👨‍💻 Autor
  
 **Pedro Henrique Ferreira de Sousa**
- 
-[![GitHub](https://img.shields.io/badge/GitHub-Pedropii77-181717?style=flat&logo=github)](https://github.com/Pedropii77)
+
+<p align="center">
+   [![GitHub](https://img.shields.io/badge/GitHub-Pedropii77-181717?style=flat&logo=github)](https://github.com/Pedropii77)
+</p>
  
 ---
  
