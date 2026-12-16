@@ -2,14 +2,16 @@
  
 Meu portfólio de desenvolvedor web: projetos, habilidades e contatos, construído com **HTML**, **CSS** e **JavaScript** no curso de Desenvolvimento Web do **Instituto Percorre**.
 
-[Acesse o site](https://portfoliopedrosousa.vercel.app/)
+<p align="center">
+   [Acesse o site](https://portfoliopedrosousa.vercel.app/)
+</p>
 
 ---
  
 ## 🛠️ Tecnologias
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,vscode"/>
 </p>
 
  
@@ -45,7 +47,7 @@ Portfolio-Percorre-202602/
 **Pedro Henrique Ferreira de Sousa**
 
 <p align="center">
-   [![GitHub](https://img.shields.io/badge/GitHub-Pedropii77-181717?style=flat&logo=github)](https://github.com/Pedropii77)
+   <a href="https://github.com/Pedropii77"><img src="https://skillicons.dev/icons?i=github"/></a>
 </p>
  
 ---
